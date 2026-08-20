@@ -1,0 +1,11 @@
+# dsh-dry-guide · 晾晒烘干指南
+
+## 工具
+
+- `dry_guide`：晾晒烘干指南：按参数返回明确建议。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-dry-guide
+```
